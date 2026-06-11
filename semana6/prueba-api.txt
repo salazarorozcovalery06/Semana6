@@ -1,0 +1,5 @@
+Al enviar una petición al POST el servidor devuelve lo siguiente
+
+estado           nombre mensaje
+------           ------ -------
+Datos  recibidos Maria  Hola comunidad
